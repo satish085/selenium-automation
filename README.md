@@ -2,7 +2,7 @@
 
 A Maven-based Selenium WebDriver test suite for validating login, navigation,
 logout, and employee CRUD workflows in the public OrangeHRM demo application.
-The project uses Java 17, Selenium 4, JUnit 5, and ExtentReports.
+The project uses Java 17, Selenium 4, JUnit 5, and ExtentReports
 
 ## Prerequisites
 
